@@ -1,0 +1,135 @@
+/* General Body Styles */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background-color: #3a0ca3; /* Fallback color */
+    background-image: linear-gradient(180deg, #4f25e8 0%, #3a0ca3 45%, #2c77d5 75%, #2ce5a9 100%);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+/* Header and Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+    opacity: 1;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 24px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0 0 40px;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* Button Styles */
+button {
+    border-radius: 8px;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-signup {
+    background-color: #8338ec;
+    color: #ffffff;
+}
+
+.btn-signup:hover {
+    background-color: #914cf0;
+}
+
+.btn-login {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.btn-login:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 16px 32px;
+}
+
+.btn-primary:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-secondary {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 16px 32px;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.75);
+}
